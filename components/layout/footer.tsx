@@ -1,0 +1,38 @@
+import React from "react";
+import Section from "./section";
+import { socials } from "@/constants";
+import Link from "next/link";
+import Image from "next/image";
+
+type Props = {};
+
+const Footer = (props: Props) => {
+  return (
+    <Section crosses className="!px-0 !py-10">
+      <div className="container flex items-center justify-center gap-10 max-sm:flex-col sm:justify-between">
+        <div className="flex flex-col gap-2">
+          <p className="caption text-n-4 lg:block">
+            &copy; {new Date().getFullYear()} CoNNIE AI. All rights reserved.
+          </p>
+          <p className="caption text-n-4 lg:block">
+            Contact: <a href="mailto:support@getcoreai.com" className="underline hover:text-n-1">support@getcoreai.com</a>
+          </p>
+        </div>
+        <ul className="flex flex-wrap gap-5">
+          {socials.map((item) => (
+            <Link
+              key={item.id}
+              href={item.url}
+              target="_blank"
+              className="flex size-10 items-center justify-center rounded-full bg-n-7 transition-colors hover:bg-n-6"
+            >
+              <Image src={item.iconUrl} width={16} height={16} alt={item.title} />
+            </Link>
+          ))}
+        </ul>
+      </div>
+    </Section>
+  );
+};
+
+export default Footer;
