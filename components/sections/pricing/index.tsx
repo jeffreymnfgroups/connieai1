@@ -34,8 +34,8 @@ const Pricing = (props: Props) => {
         </div>
 
         <Heading
-          tag="Get started with CoNNIE AI"
-          title="Transform your meetings into actionable insights"
+          tag="Start your journey with a 7-day free trial. No credit card required."
+          title="Simple, Transparent Pricing"
         />
 
         <div className="relative">

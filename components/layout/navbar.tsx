@@ -63,8 +63,8 @@ const Navbar = (props: Props) => {
         className={cn(`flex items-center px-5 max-lg:py-4 lg:px-7.5 xl:px-10`)}
       >
         <Link href="#hero" className={cn(`w-48 xl:mr-8 flex items-center gap-2`)}>
-          <Image src={starForgeSymbol} alt="CoNNIE AI" width={40} height={40} />
-          <p className="text-2xl font-grotesk font-extrabold tracking-wide">CoNNIE AI</p>
+          <Image src={starForgeSymbol} alt="Backtest Football" width={40} height={40} />
+          <p className="text-2xl font-grotesk font-extrabold tracking-wide">Backtest Football</p>
         </Link>
 
         <nav
@@ -102,10 +102,10 @@ const Navbar = (props: Props) => {
           href="#signup"
           className="button mr-8 hidden text-n-1/50 transition-colors hover:text-n-1 lg:block"
         >
-          Start Free Trial
+          New account
         </Link>
         <Button className="hidden lg:flex" href="#login">
-          Schedule Demo
+          Sign in
         </Button>
 
         <Button

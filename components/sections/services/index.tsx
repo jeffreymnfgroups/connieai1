@@ -3,7 +3,7 @@
 import React, { useState } from "react"
 import Section from "@/components/layout/section"
 import Heading from "../../atoms/heading"
-import { connieServices, connieServicesIcons, images } from "@/constants"
+import { starForgeServices, starForgeServicesIcons, images } from "@/constants"
 import Image from "next/image"
 import Generating from "../../atoms/generating"
 import {
@@ -23,8 +23,8 @@ const Services = (props: Props) => {
     <Section id="how-to-use">
       <div className="container">
         <Heading
-          title="End-to-End Meeting Intelligence & Automation"
-          text="This isn't just meeting transcription—it's complete execution automation"
+          title="How Backtest Football Works"
+          text="A laboratory for validating your betting strategies with real-time and historical data."
         />
 
         <div className="relative">
@@ -32,7 +32,7 @@ const Services = (props: Props) => {
             <div className="pointer-events-none absolute left-0 top-0 h-full md:w-3/5 xl:w-auto">
               <Image
                 src={images.service1}
-                alt="smartest ai"
+                alt="football data dashboard"
                 width={800}
                 height={730}
                 className="size-full object-cover md:object-right"
@@ -40,25 +40,27 @@ const Services = (props: Props) => {
             </div>
 
             <div className="relative z-1 ml-auto max-w-[17rem]">
-              <h4 className="h4 mb-4">Meeting Intelligence</h4>
+              <h4 className="h4 mb-4">Integrated Analysis</h4>
               <p className="body-2 mb-12 text-n-3">
-                CoNNIE AI unlocks the potential of AI-powered meeting automation
+                Visualize how real-time game pressure and betting price interact. Overlay graphs make it easy to see the influence between the two.
               </p>
               <ul className="body-2">
-                {connieServices.map((service, index) => (
-                  <li
-                    key={index}
-                    className="flex items-start border-t border-n-6 py-4"
-                  >
-                    <Image
-                      src={images.check}
-                      alt="check"
-                      width={24}
-                      height={24}
-                    />
-                    <p className="ml-4">{service}</p>
-                  </li>
-                ))}
+                <li className="flex items-start border-t border-n-6 py-4">
+                  <Image src={images.check} alt="check" width={24} height={24} />
+                  <p className="ml-4">Tagging System for strategies and game situations</p>
+                </li>
+                <li className="flex items-start border-t border-n-6 py-4">
+                  <Image src={images.check} alt="check" width={24} height={24} />
+                  <p className="ml-4">Notes on Timeline for organized, personal study</p>
+                </li>
+                <li className="flex items-start border-t border-n-6 py-4">
+                  <Image src={images.check} alt="check" width={24} height={24} />
+                  <p className="ml-4">Live &quot;Future Testing&quot; with real-time data</p>
+                </li>
+                <li className="flex items-start border-t border-n-6 py-4">
+                  <Image src={images.check} alt="check" width={24} height={24} />
+                  <p className="ml-4">Exclusive Discord Community for subscribers</p>
+                </li>
               </ul>
             </div>
             <Generating className="absolute inset-x-4 bottom-4 border border-n-1/10 lg:bottom-8 lg:left-1/2 lg:right-auto lg:-translate-x-1/2" />
@@ -76,9 +78,10 @@ const Services = (props: Props) => {
                 />
               </div>
               <div className="absolute inset-0 flex flex-col justify-end bg-gradient-to-b from-n-8/0 to-n-8/90 p-8 lg:p-15">
-                <h4 className="h4 mb-4">CRM Integration</h4>
+                <h4 className="h4 mb-4">Photo editing</h4>
                 <p className="body-2 mb-12 text-n-3">
-                  Automatically sync meeting insights with your CRM and create actionable follow-ups. Try it now!
+                  Automatically enhance your photos using our AI app&apos;s
+                  photo editing feature. Try it now!
                 </p>
               </div>
 
@@ -87,13 +90,13 @@ const Services = (props: Props) => {
 
             <div className="overflow-hidden rounded-3xl bg-n-7 p-4 lg:min-h-[46rem]">
               <div className="px-4 py-12 xl:px-8">
-                <h4 className="h4 mb-4">Automated Follow-ups</h4>
+                <h4 className="h4 mb-4">Live Dashboard</h4>
                 <p className="body-2 mb-8 text-n-3">
-                  The world's most powerful AI meeting automation engine. What will you automate?
+                  Practice your strategy in real-time with live game data—no real bets required. Visualize odds, pressure, and your notes as the match unfolds.
                 </p>
 
                 <ul className="flex items-center justify-between">
-                  {connieServicesIcons.map((item, index) => (
+                  {starForgeServicesIcons.map((item, index) => (
                     <li
                       key={index}
                       onClick={() => setSelectedItem(index)}
@@ -123,7 +126,7 @@ const Services = (props: Props) => {
                   className="size-full object-cover"
                   width={520}
                   height={400}
-                  alt="scary robot"
+                  alt="live football match analysis"
                 />
 
                 <VideoChatMessage />

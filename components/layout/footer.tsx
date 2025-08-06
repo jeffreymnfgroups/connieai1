@@ -10,14 +10,9 @@ const Footer = (props: Props) => {
   return (
     <Section crosses className="!px-0 !py-10">
       <div className="container flex items-center justify-center gap-10 max-sm:flex-col sm:justify-between">
-        <div className="flex flex-col gap-2">
-          <p className="caption text-n-4 lg:block">
-            &copy; {new Date().getFullYear()} CoNNIE AI. All rights reserved.
-          </p>
-          <p className="caption text-n-4 lg:block">
-            Contact: <a href="mailto:support@getcoreai.com" className="underline hover:text-n-1">support@getcoreai.com</a>
-          </p>
-        </div>
+        <p className="caption text-n-4 lg:block">
+          &copy; {new Date().getFullYear()} backtestfootball.com. All rights reserved.
+        </p>
         <ul className="flex flex-wrap gap-5">
           {socials.map((item) => (
             <Link

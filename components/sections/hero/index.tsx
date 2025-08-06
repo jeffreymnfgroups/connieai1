@@ -27,23 +27,13 @@ const Hero = (props: Props) => {
       <div className="container relative" ref={parallaxRef}>
         <div className="relative z-1 mx-auto mb-16 max-w-[62rem] text-center md:mb-20 lg:mb-24">
           <h1 className="h1 mb-6">
-          Stop Losing Track of What Matters Most in Your&nbsp;Meetings
-          <span className="relative inline-block">
-              CoNNIE AI
-              <Image
-                src={images.curve}
-                className="absolute left-0 top-full w-full xl:-mt-2"
-                width={624}
-                height={28}
-                alt="curve"
-              />
-            </span>
+            Analyze. Learn. Win. The definitive platform for validating your betting strategies.
           </h1>
-          <p className={cn("body-1 max-w-3xl mx-auto mb-6 text-n-2 lg:mb-8")}>
-          CoNNIE AI transforms every sales call, team meeting, and onboarding session into actionable insights and automated follow-ups.
+          <p className={cn("body-1 max-w-3xl mx-auto mb-6 text-n-2 lg:mb-8")}> 
+            At backtestfootball.com, we&apos;re changing the way you analyze sports betting. We don&apos;t just provide data; we give you the context and tools to build a winning strategy. Our platform is the only one that natively integrates game pressure graphs with per-minute betting prices and volumes. This allows you to understand the &quot;why&quot; behind odds movements and fine-tune your decisions.
           </p>
           <Button href="#pricing" white>
-          Start Your Free Trial
+            Start Your 7-Day Free Trial Today!
           </Button>
         </div>
 
@@ -65,7 +55,7 @@ const Hero = (props: Props) => {
                   width={1024}
                   height={490}
                   className="w-full translate-y-[8%] scale-[1.7] md:translate-y-[-10%] md:scale-100 lg:translate-y-[-23%]"
-                  alt="AI"
+                  alt="football analysis"
                 />
 
                 <Generating className="absolute inset-x-4 bottom-5 md:bottom-8 md:left-1/2 md:right-auto md:w-[31rem] md:-translate-x-1/2" />
@@ -83,7 +73,7 @@ const Hero = (props: Props) => {
                 <ScrollParallax isAbsolutelyPositioned>
                   <Notification
                     className="absolute bottom-44 right-[-5.5rem] hidden w-72 xl:flex"
-                    title="Code generation"
+                    title="Live odds and pressure notification"
                   />
                 </ScrollParallax>
               </div>

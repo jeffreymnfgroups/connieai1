@@ -109,10 +109,10 @@ const {
 export const navigation = [
   { id: "0", title: "Features", url: "#features" },
   { id: "1", title: "Pricing", url: "#pricing" },
-  { id: "2", title: "How it works", url: "#how-to-use" },
+  { id: "2", title: "How to use", url: "#how-to-use" },
   { id: "3", title: "Roadmap", url: "#roadmap" },
-  { id: "4", title: "Start Free Trial", url: "#signup", onlyMobile: true },
-  { id: "5", title: "Schedule Demo", url: "#login", onlyMobile: true },
+  { id: "4", title: "New account", url: "#signup", onlyMobile: true },
+  { id: "5", title: "Sign in", url: "#login", onlyMobile: true },
 ]
 
 export const heroIcons = [homeSmile, file02, searchMd, plusSquare]
@@ -121,13 +121,13 @@ export const notificationImages = [notification4, notification3, notification2]
 
 export const companyLogos = [yourlogo, yourlogo, yourlogo, yourlogo, yourlogo]
 
-export const connieServices = [
-  "Meeting Intelligence",
-  "CRM Integration",
-  "Automated Follow-ups",
+export const starForgeServices = [
+  "Photo generating",
+  "Photo enhance",
+  "Seamless Integration",
 ]
 
-export const connieServicesIcons = [
+export const starForgeServicesIcons = [
   recording03,
   recording01,
   disc02,
@@ -138,114 +138,110 @@ export const connieServicesIcons = [
 export const roadmap = [
   {
     id: "0",
-    title: "Advanced AI Analysis",
-    text: "Enhanced AI capabilities to extract deeper insights from meeting conversations, identifying key pain points and opportunities.",
-    date: "Q1 2024",
+    title: "Voice recognition",
+    text: "Enable the chatbot to understand and respond to voice commands, making it easier for users to interact with the app hands-free.",
+    date: "May 2023",
     status: "done",
     imageUrl: roadmap1,
     colorful: true,
   },
   {
     id: "1",
-    title: "Multi-Platform Integration",
-    text: "Expand integration capabilities to include more CRM platforms and project management tools for seamless workflow automation.",
-    date: "Q2 2024",
+    title: "Gamification",
+    text: "Add game-like elements, such as badges or leaderboards, to incentivize users to engage with the chatbot more frequently.",
+    date: "May 2023",
     status: "progress",
     imageUrl: roadmap2,
   },
   {
     id: "2",
-    title: "Custom AI Training",
-    text: "Allow users to train the AI on their specific business context and terminology for more accurate insights and actions.",
-    date: "Q3 2024",
+    title: "Chatbot customization",
+    text: "Allow users to customize the chatbot's appearance and behavior, making it more engaging and fun to interact with.",
+    date: "May 2023",
     status: "done",
     imageUrl: roadmap3,
   },
   {
     id: "3",
-    title: "Advanced Analytics Dashboard",
-    text: "Comprehensive analytics and reporting features to track meeting effectiveness and follow-up success rates.",
-    date: "Q4 2024",
+    title: "Integration with APIs",
+    text: "Allow the chatbot to access external data sources, such as weather APIs or news APIs, to provide more relevant recommendations.",
+    date: "May 2023",
     status: "progress",
     imageUrl: roadmap4,
   },
 ]
 
 export const collabText =
-  "With intelligent automation and enterprise-grade security, CoNNIE AI transforms how teams handle post-meeting execution."
+  "With smart automation and top-notch security, it's the perfect solution for teams looking to work smarter."
 
 export const collabContent = [
   { id: "0", title: "Seamless Integration", text: collabText },
   { id: "1", title: "Smart Automation" },
-  { id: "2", title: "Enterprise Security" },
+  { id: "2", title: "Top-notch Security" },
 ]
 
 export const collabApps = [
-  { id: "0", title: "Zoom", icon: figma, width: 26, height: 36 },
-  { id: "1", title: "Teams", icon: notion, width: 34, height: 36 },
-  { id: "2", title: "Airtable", icon: discord, width: 36, height: 28 },
+  { id: "0", title: "Figma", icon: figma, width: 26, height: 36 },
+  { id: "1", title: "Notion", icon: notion, width: 34, height: 36 },
+  { id: "2", title: "Discord", icon: discord, width: 36, height: 28 },
   { id: "3", title: "Slack", icon: slack, width: 34, height: 35 },
-  { id: "4", title: "Salesforce", icon: photoshop, width: 34, height: 34 },
-  { id: "5", title: "HubSpot", icon: protopie, width: 34, height: 34 },
-  { id: "6", title: "Notion", icon: framer, width: 26, height: 34 },
-  { id: "7", title: "Asana", icon: raindrop, width: 38, height: 32 },
+  { id: "4", title: "Photoshop", icon: photoshop, width: 34, height: 34 },
+  { id: "5", title: "Protopie", icon: protopie, width: 34, height: 34 },
+  { id: "6", title: "Framer", icon: framer, width: 26, height: 34 },
+  { id: "7", title: "Raindrop", icon: raindrop, width: 38, height: 32 },
 ]
 
+// Pricing plans for backtestfootball.com (Weekly, Monthly, Yearly, all with Discord access and 7-day free trial)
 export const pricing = [
   {
     id: "0",
-    title: "Starter",
-    description: "Perfect for small teams and individual professionals",
-    price: "29",
+    title: "Weekly",
+    description: "Full access for 7 days. Includes Discord community.",
+    price: "19",
     features: [
-      "Up to 50 meetings per month",
-      "Basic AI insights and summaries",
-      "CRM integration with Airtable",
-      "Email support",
+      "Full access to all platform features",
+      "Exclusive Discord community access",
+      "7-day free trial (no credit card required)",
     ],
   },
   {
     id: "1",
-    title: "Professional",
-    description: "Ideal for growing sales teams and agencies",
-    price: "99",
+    title: "Monthly",
+    description: "Best for regular users. Includes Discord community.",
+    price: "59",
     features: [
-      "Up to 500 meetings per month",
-      "Advanced AI analysis and insights",
-      "Multi-CRM integration",
-      "Automated follow-up generation",
-      "Priority support",
+      "Full access to all platform features",
+      "Exclusive Discord community access",
+      "7-day free trial (no credit card required)",
     ],
   },
   {
     id: "2",
-    title: "Enterprise",
-    description: "Custom solutions for large organizations",
-    price: null,
+    title: "Yearly",
+    description: "Save 17% with annual billing. Includes Discord community.",
+    price: "590",
     features: [
-      "Unlimited meetings",
-      "Custom AI training",
-      "Advanced analytics dashboard",
-      "Dedicated account manager",
-      "Custom integrations",
-      "SLA guarantees",
+      "Full access to all platform features",
+      "Exclusive Discord community access",
+      "7-day free trial (no credit card required)",
+      "Save 17% compared to monthly plan",
     ],
   },
-]
-
+];
+// Benefits/features for backtestfootball.com (Integrated Analysis, Tagging System, Notes, Live Testing, Discord Community)
 export const benefits = [
   {
     id: "0",
-    title: "Captures & Analyzes Transcripts",
-    text: "Auto-processes every sales call, onboarding training, team meeting, or implementation call with real-time transcript capture and AI-driven content analysis.",
+    title: "Integrated Analysis",
+    text: "Visualize how real-time game pressure and betting price interact. Overlay graphs make it easy to see the influence between the two.",
     backgroundUrl: "assets/benefits/card-1.svg",
     iconUrl: benefitIcon1,
     imageUrl: benefitImage2,
   },
   {
     id: "1",
-    title: "Finds the Right CRM Record",
-    text: "AI matches meeting content to correct account in CRM/micro-CRM with seamless data synchronization and Airtable integration.",
+    title: "Tagging System",
+    text: "Tag your strategies or game situations (e.g., 'Late-game comeback', '1-0 lead pressure') for organized study and quick recall.",
     backgroundUrl: "assets/benefits/card-2.svg",
     iconUrl: benefitIcon2,
     imageUrl: benefitImage2,
@@ -253,16 +249,16 @@ export const benefits = [
   },
   {
     id: "2",
-    title: "Executes Next Steps Instantly",
-    text: "Project updates, onboarding actions, and sales follow-ups automatically assigned with task creation in project management tools.",
+    title: "Notes on Timeline",
+    text: "Save personal notes and observations directly on a game's timeline. Perfect for detailed, organized study.",
     backgroundUrl: "assets/benefits/card-3.svg",
     iconUrl: benefitIcon3,
     imageUrl: benefitImage2,
   },
   {
     id: "3",
-    title: "Custom Follow-Ups & Personalization",
-    text: "AI tailors follow-ups based on conversation's key pain points with contextual messaging that adapts to discussion context.",
+    title: "Live 'Future Testing'",
+    text: "Practice your strategy in real-time with live game data—no real bets required. Prepare for future opportunities in a risk-free environment.",
     backgroundUrl: "assets/benefits/card-4.svg",
     iconUrl: benefitIcon4,
     imageUrl: benefitImage2,
@@ -270,21 +266,13 @@ export const benefits = [
   },
   {
     id: "4",
-    title: "AI-Powered Research Assist",
-    text: "Multi-agent research tool pulls relevant data when insights are needed, with supplementary research to enhance follow-up process.",
+    title: "Exclusive Discord Community",
+    text: "Join a private Discord group for subscribers. Share strategies, insights, and get exclusive updates.",
     backgroundUrl: "assets/benefits/card-5.svg",
     iconUrl: benefitIcon1,
     imageUrl: benefitImage2,
   },
-  {
-    id: "5",
-    title: "End-to-End Automation",
-    text: "Complete workflow automation from meeting capture to task execution, ensuring nothing gets missed in the post-meeting process.",
-    backgroundUrl: "assets/benefits/card-6.svg",
-    iconUrl: benefitIcon2,
-    imageUrl: benefitImage2,
-  },
-]
+];
 
 export const socials = [
   { id: "0", title: "Discord", iconUrl: discordBlack, url: "#" },

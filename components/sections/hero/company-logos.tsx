@@ -6,7 +6,7 @@ const CompanyLogos = ({ className }: { className: string }) => {
   return (
     <div className={className}>
       <h5 className="tagline mb-6 text-center text-n-1/50">
-        Trusted by teams to automate their meeting workflows
+        Helping people create beautiful content at
       </h5>
       <ul className="flex">
         {companyLogos.map((logo, index) => (

@@ -1,8 +1,6 @@
-# Ai SaaS Landing Page - StarForge
+# backtestfootball.com - Sports Betting Strategy Lab
 
 <!-- GitHub badges -->
-
-<!-- [![Latest release](https://img.shields.io/github/v/release/aayushbharti/ai-saas-landing-starter?label=Latest%20release&style=social)](https://github.com/aayushbharti/ai-saas-landing-starter/releases/tag/v0.1.0) -->
 
 [![Stars](https://img.shields.io/github/stars/aayushbharti/ai-saas-landing-starter?style=social)](https://github.com/aayushbharti/ai-saas-landing-starter/stargazers)
 [![Fork](https://img.shields.io/github/forks/aayushbharti/ai-saas-landing-starter?style=social)](https://github.com/aayushbharti/ai-saas-landing-starter/forks)
@@ -25,14 +23,11 @@
 ## 🌐 Live Demo
 
 Explore the live demonstration of the project:
-[ai-saas-landing-starter](https://ai-saas-landing-starter.vercel.app/)
+[backtestfootball.com](https://backtestfootball.com/)
 
 ## 📝 Description
 
-**StarForge** is a Modern UI/UX website, developed using Next.js, React, and
-Tailwind CSS, exemplifies modern UI/UX principles. Its sleek design, seamless
-animations, and overall user experience set a high standard, serving as a
-reference or inspiration for future modern applications or websites in general.
+**backtestfootball.com** is a modern sports betting analysis platform. It provides a unique laboratory for bettors to validate and refine their strategies using real-time game pressure metrics and historical betting odds (price and volume). The platform offers powerful tools for integrated analysis, tagging, note-taking, live strategy testing, and community collaboration.
 
 <details><summary><b>Folder Structure</b></summary>
 
@@ -137,7 +132,7 @@ ai-saas-landing-starter/
 
 ## ✨ Technologies Used
 
-<details><summary><b>StarForge</b> is built using the following technologies:</summary>
+<details><summary><b>backtestfootball.com</b> is built using the following technologies:</summary>
 
 - [TypeScript](https://www.typescriptlang.org/): TypeScript is a typed superset
   of JavaScript that compiles to plain JavaScript.
@@ -296,7 +291,7 @@ project and made it possible:
 
 ## 📋 License
 
-**StarForge** is open source software
+**backtestfootball.com** is open source software
 [licensed as MIT](https://opensource.org/license/mit/) and is free to use — See
 [LICENSE](https://github.com/aayushbharti/ai-saas-landing-starter/blob/main/LICENSE)
 for more details.
